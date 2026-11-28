@@ -27,7 +27,7 @@ layout: wrapper
 							{% if lang == 'it' %}
 								o anche:
 							{% else %}
-								or also:
+								also:
 							{% endif %}
 						</dt>
 						{% for alias in aliases %}
@@ -112,7 +112,7 @@ layout: wrapper
 
 	<article class='e-content' data-pagefind-body>
 		<audio controls preload='auto'>
-			<source src='/assets/sconnesso/{{ audio }}.{{ format }}'>
+			<source src='/sconnesso/{{ audio }}.{{ format }}'>
 		</audio>
 		{{ content }}
 	</article>

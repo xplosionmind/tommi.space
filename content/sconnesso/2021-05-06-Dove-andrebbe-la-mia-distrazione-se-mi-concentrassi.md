@@ -5,7 +5,7 @@ season: 1
 episode: 3
 audio: S01E03
 format: mp3
-length: 456
+duration: 456
 permalink: /distrazione/
 redirect_from: ['/sconnesso/distrazione/','/dove-andrebbe-la-mia-distrazione-se-mi-concentrassi/']
 description: Una riflessione sul valore delle idee frutto di distrazioni.

@@ -5,7 +5,7 @@ season: 1
 episode: 2
 audio: S01E02
 format: mp3
-length: 2138
+duration: 2138
 permalink: /sconnesso/qsm/
 description: Lettura della pagina “Perché” di quitsocialmedia.club
 ---

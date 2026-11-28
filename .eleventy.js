@@ -1,6 +1,7 @@
 import { InputPathToUrlTransformPlugin, EleventyRenderPlugin, IdAttributePlugin } from '@11ty/eleventy';
 import syntaxHighlight from '@11ty/eleventy-plugin-syntaxhighlight';
 import htmlMinifier from 'html-minifier-next';
+import { statSync } from 'node:fs';
 import process from 'node:process';
 import { execSync } from 'node:child_process';
 
@@ -56,6 +57,11 @@ export default function (eleventyConfig) {
 	}));
 
 	// Collections //
+	eleventyConfig.addCollection('bbb', function (collection) {
+		return collection.getFilteredByGlob('content/bbb/*').sort((a, b) => {
+			return b.date - a.date;
+		});
+	});
 	eleventyConfig.addCollection('filinge', function (collection) {
 		return collection.getFilteredByGlob('content/filinge/*').sort((a, b) => {
 			return b.date - a.date;
@@ -159,6 +165,10 @@ export default function (eleventyConfig) {
 		}).join('');
 	});
 
+	eleventyConfig.addFilter('enclosureLength', (file, format, folder) =>
+		statSync(`assets/${folder}/${file}.${format}`).size
+	);
+
 	// Production-only //
 	if (process.env.ELEVENTY_ENV != 'development') {
 		// Validate HTML //
@@ -202,6 +212,10 @@ export default function (eleventyConfig) {
 
 	if (process.env.CSS_NAKED) {
 		eleventyConfig.addGlobalData('cssNaked', true);
+	};
+
+	if (process.env.LIVE) {
+		eleventyConfig.addGlobalData('live', true);
 	};
 
 	eleventyConfig.on('eleventy.after', () => {
