@@ -7,6 +7,18 @@
 		"type": "git",
 		"url": "git@codeberg.org:tommi/tommi.space.git"
 	},
+	"scripts": {
+		"eleventy:watch": "ELEVENTY_ENV=development eleventy --serve --watch --incremental",
+		"eleventy:build": "ELEVENTY_ENV=production eleventy",
+		"sass:watch": "sass --watch --style=compressed styles:www",
+		"sass:build": "sass --style=compressed styles/:www",
+		"start": "pnpm run eleventy:watch & pnpm run sass:watch",
+		"build": "rm -rf www && pnpm run eleventy:build && pnpm run sass:build",
+		"start-naked": "CSS_NAKED=true pnpm run start",
+		"build-naked": "CSS_NAKED=true pnpm run build",
+		"debug": "DEBUG='Eleventy*' pnpm run build",
+		"atproto": "node --env-file=.env ./atproto/records.js"
+	},
 	"keywords": [
 		"11ty",
 		"blog",
@@ -29,5 +41,33 @@
 	"bugs": {
 		"url": "https://github.com/xplosionmind/tommi.space/issues"
 	},
-	"homepage": "https://tommi.space/"
+	"homepage": "https://tommi.space/",
+	"dependencies": {
+		"@11ty/eleventy": "^3.1.8",
+		"@11ty/eleventy-dev-server": "^3.0.0-alpha.17",
+		"@11ty/eleventy-fetch": "^6.0.1",
+		"@11ty/eleventy-img": "^7.1.1",
+		"@11ty/eleventy-plugin-syntaxhighlight": "^5.0.2",
+		"@saiballo/eleventy-plugin-validate-html": "^1.0.6",
+		"@uncenter/eleventy-plugin-toc": "^2.1.2",
+		"biblatex-csl-converter": "github:h-tex/biblatex-csl-converter",
+		"citeproc": "^2.4.63",
+		"csv-parse": "^7.0.3",
+		"eleventy-plugin-embed-everything": "^1.21.2",
+		"eleventy-plugin-robotstxt": "^1.0.2",
+		"html-minifier-next": "^9.1.2",
+		"js-yaml": "^5.5.0",
+		"liquidjs": "^10.30.1",
+		"locale-en-us": "^0.0.2",
+		"markdown-it": "^15.0.3",
+		"markdown-it-anchor": "^10.1.0",
+		"markdown-it-attrs": "^5.0.1",
+		"markdown-it-footnote": "^4.0.0",
+		"markdown-it-mark": "^4.0.0",
+		"markdown-it-task-lists": "^2.1.1",
+		"pagefind": "^1.6.0",
+		"sass": "^1.108.2",
+		"style-vancouver": "^0.0.2",
+		"utopia-core-scss": "^1.3.1"
+	}
 }
