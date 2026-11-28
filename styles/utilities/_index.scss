@@ -22,7 +22,7 @@
 	flex-wrap: wrap;
 	align-items: center;
 	justify-content: center;
-	gap: var(--space-xs);
+	gap: var(--gap, var(--space-xs));
 }
 
 .gap-2xs {
@@ -100,4 +100,10 @@
 
 .pixelated {
 	image-rendering: pixelated;
+}
+
+.flow {
+	& > * + * {
+		margin-top: var(--flow, var(--space-xs));
+	}
 }

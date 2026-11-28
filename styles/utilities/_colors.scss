@@ -41,16 +41,20 @@
 }
 
 .razzmatazz {
+	--primary: #53B9FF;
 	color: #FFF;
 	background: var(--razzmatazz);
 	border-color: var(--razzmatazz);
+	::selection {
+		background: var(--purple);
+	}
 }
 
 .xpub {
 	color: #FFF;
 	background: radial-gradient(circle, hsl(210 98% 19.6%) 0%, hsl(251 47.6% 38.8%) 50%, hsl(300 47.6% 38.8%) 100%);
 	a {
-		color: var(--razzmatazz);
+		color: #9DD3FF;
 	}
 }
 

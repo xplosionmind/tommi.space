@@ -17,7 +17,7 @@ footer {
 		max-width: 15rem;
 	}
 	.footer-text {
-		max-width: 68ch;
+		max-width: 50rem;
 	}
 }
 
@@ -48,22 +48,12 @@ footer {
 	}
 }
 
-#labels {
-	justify-content: start;
-	a {
-		border: outset 2px var(--bg);
-		&:hover {
-			border: inset 2px var(--bg);
-		}
-	}
-}
-
-#madeby {
+#madeby-badge {
 	--bg: #FFF;
 	background: var(--bg);
 }
 
-#html-energy {
+#html-energy-badge {
 	--bg: #222;
 	background: var(--bg);
 	color: #FFF;
@@ -76,8 +66,8 @@ footer {
 	}
 }
 
-#madeby,
-#eleventy,
+#madeby-badge,
+#eleventy-badge,
 #small-web-badge {
 	width: 88px;
 	height: 31px;

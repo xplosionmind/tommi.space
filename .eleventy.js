@@ -9,6 +9,7 @@ import markdownIt from 'markdown-it';
 import markdownItAnchor from 'markdown-it-anchor';
 import markdownItFootnote from 'markdown-it-footnote';
 import markdownItMark from 'markdown-it-mark';
+import markdownItTaskList from 'markdown-it-task-lists';
 
 import { load as loadYaml } from 'js-yaml';
 import { parse as csvParse } from 'csv-parse/sync';
@@ -42,7 +43,8 @@ export default function (eleventyConfig) {
 		html: true,
 		linkify: true,
 		typographer: true
-	}).use(markdownItFootnote)
+	}).use(markdownItTaskList)
+		.use(markdownItFootnote)
 		.use(markdownItMark)
 		.use(markdownItAnchor, {
 			permalink: markdownItAnchor.permalink.headerLink(),

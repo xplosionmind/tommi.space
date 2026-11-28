@@ -53,7 +53,8 @@ p {
 	a {
 		font-weight: normal;
 		text-decoration: underline;
-		&::before {
+		&::before,
+		&::after {
 			content: none !important;
 		}
 	}
@@ -66,5 +67,20 @@ p {
 .bio {
 	#title {
 		display: none;
+	}
+}
+
+figure {
+	&.gallery {
+		margin: var(--space-s) auto;
+		padding: 0;
+		border: none;
+		div {
+			display: grid;
+			grid: auto-flow / 1fr 1fr;
+		}
+		img {
+			height: 15rem;
+		}
 	}
 }

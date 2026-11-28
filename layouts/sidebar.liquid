@@ -42,7 +42,7 @@ type: CollectionPage
 							{% if lang == 'it' %}
 								o anche:
 							{% else %}
-								or also:
+								also:
 							{% endif %}
 						</dt>
 						{% for alias in aliases %}
@@ -121,7 +121,7 @@ type: CollectionPage
 				{% endif %}
 				{% if backlinks.size > 0 %}
 					<div id=backlinks>
-						<dt>What links here:</dt>
+						<dt>💡 What links here:</dt>
 						{% for bl in backlinks %}
 							<dd><a href='{{ bl.url }}'>{{ bl.title }}</a></dd>
 						{% endfor %}
