@@ -19,6 +19,7 @@ import { eleventyImageTransformPlugin } from '@11ty/eleventy-img';
 import pluginRobotsTxt from 'eleventy-plugin-robotstxt';
 import validateHtml from '@saiballo/eleventy-plugin-validate-html'
 
+import pluginCitations from './plugins/pluginCitations/index.js';
 import pluginMarkdownEmbed from './plugins/pluginMarkdownEmbed.js';
 import pluginBacklinks from './plugins/pluginBacklinks.js';
 
@@ -108,6 +109,9 @@ export default function (eleventyConfig) {
 	});
 
 	// Plugins //
+	eleventyConfig.addPlugin(pluginCitations, {
+		style: 'plugins/pluginCitations/csl/harvard-cite-them-right.csl'
+	});
 	eleventyConfig.addPlugin(pluginEmbed, {
 		add: ['mastodon'],
 		youtube: {
