@@ -1,0 +1,9 @@
+{
+	"layout": "bbb",
+	"class": "bbb",
+	"primary": "sconnesso",
+	"permalink": "/bbb/{{ date | date: '%Y-%m-%d' }}/",
+	"sitemap": {
+		"changefreq": "yearly"
+	}
+}

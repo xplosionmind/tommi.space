@@ -17,34 +17,42 @@ og_image:
 	<p>The Barrio’s Bards Banquet is a monthly show where we discuss and share practices of clownery to cross-pollinate and burst bubbles.</p>
 	<p>This meetup (<q>banquet</q>) welcomes bards, jesters, and clowns inhabit niches and are fascinated by weird practices. In particular, we’ll be reflecting on the role of the neighbourhood (<q>barrio</q>) in any sort of endeavour.</p>
 	<p>In an era of macroscopic and overwhelming challenges, addressing crises in a local context, <strong>from below</strong>, is a radical act. This gathering aims at fostering intergalactic collaborations amongst jesters who share this goal.</p>
-	<div class='flex'>
-		<a class='yellow button' href=https://radio.worm.org>Listen live</a>
-		<a class='blue button' href=https://tommi.space/bbb/join/>Participate live</a>
-	</div>
+	{% if live %}
+		<div class=flex>
+			<a class='yellow button' href=https://radio.worm.org>Listen live</a>
+			<a class='blue button' href=/bbb/join/>Participate live</a>
+		</div>
+	{% endif %}
 </article>
 <div class=one-third>
 	<img src=/assets/bbb/barrio-bards-banquet-cover.png alt='An illustration of Tommi’s head exploding, with the title of the show and information about it'>
 </div>
+
+	<div class='wide entries-list subgrid'>
+		{% for episode in collections.bbb reversed%}
+			<a class='span-2 background box | center' href='{{ episode.url }}'>
+				<h2><time class='dt-published' datetime='{{ episode.date | date_to_xmlschema }}'>{{ episode.date | date: '%d %B %Y'}}</time></h2>
+				<p>{{ episode.data.description | markdownify | strip_html }}</p>
+				{% render 'entry-tags.liquid', tags: episode.data.tags, site: site, size: 'tiny' %}
+			</a>
+		{% endfor %}
+	</div>
+
 <div class='middle flow'>
 	<h2>Shows</h2>
+
+	{% for show in collections.bbb %}
+		<audio></audio>
+	{% endfor %}
+	<h3>Future episodes</h3>
 	<article>
-		<h3>21 September 2026</h3>
-		<p>The episode went live successfully! Its recording will be published here soon.</p>
+		<h4>14 December 2026</h4>
 	</article>
 	<article>
-		<h3>19 October 2026</h3>
+		<h4>25 January 2027</h4>
 	</article>
 	<article>
-		<h3>16 November 2026</h3>
-	</article>
-	<article>
-		<h3>14 December 2026</h3>
-	</article>
-	<article>
-		<h3>25 January 2027</h3>
-	</article>
-	<article>
-		<h3>22 February 2027</h3>
+		<h4>22 February 2027</h4>
 	</article>
 </div>
 <article class='middle flow'>
