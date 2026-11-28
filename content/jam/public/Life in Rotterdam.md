@@ -1,6 +1,6 @@
 ---
 date: 2025-08-06T20:38:00+02:00
-updated: 2025-12-12T14:10:00+02:00
+updated: 2026-10-03T11:55:48+02:00
 aliases: [Rotterdam Life, Living in Rotterdam, Life in the Netherlands]
 tags: [wip, place/Rotterdam]
 permalink: /rotterdam/
@@ -95,3 +95,18 @@ Free dinners are every Wednesday at 19:00, I will definitely try to go from time
 I am trying to acquire wisdom to recover perfectly edible food that would be thrown away from (super)markets. Keeping some notes about it here.
 
 - Visserijplein on Saturday
+
+## Bakfiets
+
+Bakfiets is the Dutch name for <q>cargo bikes</q>.
+
+- It’s possible to rent a huge bakfiets for free from Gemeente Rotterdam. It’s sufficient to [login here with DigiD](https://www.rotterdam.nl/aanhangwagen-of-bakfiets-lenen 'Aanhangwagen of bakfiets lenen – Gemeente Rotterdam').
+- [BAQME](https://baqme.com) is a private bakfiets sharing service but it’s very expensive.
+
+## Scrap material collection
+
+I have been doing several projects made with recycled or scrap objects. It is incredible how many items and how much raw material it’s possible to find in Rotterdam, as long as you know where and how to look.
+
+- [010 trash=treasure Signal Group](https://signal.group/#CjQKIMgnrxvQM-VldtfaCgQM808daQhkRITF4Ca47iRtKd79EhAb7kBDglj633wSfUsG2hkD)
+- Construction sites:
+	- [De Wielewaal \| Nieuwbouw Rotterdam Zuid](https://www.nieuwbouw-dewielewaal.nl/)

@@ -1,6 +1,6 @@
 ---
 date: 2020-03-21T01:00:00+01:00
-updated: 2026-08-13T22:01:05+02:00
+updated: 2026-09-30T12:11:00+02:00
 aliases: [VPS configuration, Server setup, Server configuration]
 tags: [geek/sysad]
 permalink: /linux/
@@ -254,4 +254,48 @@ sudo chmod 600 /swapfile
 sudo mkswap /swapfile
 sudo swapon /swapfile
 echo '/swapfile none swap sw 0 0' | sudo tee -a /etc/fstab
+```
+
+## Change hostname
+
+The hostname is the name of the machine.^[[How to Change Hostname in Linux: Full Guide – Contabo](https://contabo.com/blog/how-to-change-hostname-in-linux/)]
+
+To change the hostname, there is the dedicateed command [hostnamectl](https://manpages.debian.org/stable/systemd/hostnamectl.1.html).
+
+```zsh
+sudo hostnamectl set-hostname newname
+```
+
+```zsh
+# two different commands to get information about it
+sudo hostnamectl
+hostname
+```
+
+## Change default terminal application
+
+### `gsettings`
+
+Check the current default value:^[[How do you change default terminal? – GNOME Forum](https://discourse.gnome.org/t/how-do-you-change-default-terminal/10010)]
+
+```zsh
+gsettings get org.gnome.desktop.default-applications.terminal exec
+```
+
+Tell GNOME what is the default terminal application:
+
+```zsh
+gsettings set org.gnome.desktop.default-applications.terminal exec ghostty
+```
+
+### `xdg-terminal-exec`
+
+`xdg-terminal-exec`^[https://manpages.debian.org/stable/xdg-terminal-exec/xdg-terminal-exec.1.html] is a <q cite=https://manpages.debian.org/stable/xdg-terminal-exec/xdg-terminal-exec.1.html>shell-based implementation of the proposed Default Terminal Execution Specification. Launches preferred terminal emulator, with or without optionally supplied command.</q>
+
+Setting up `xdg-terminal-exec`:^[https://gist.github.com/rajayonin/244499948d1b25839b2a878e3aab37e7]
+
+```zsh
+sudo dnf install xdg-terminal-exec
+sudo ln -s /usr/share/applications/com.mitchellh.ghostty.desktop /usr/share/xdg-terminals
+echo com.mitchellh.ghostty.desktop > ~/.config/xdg-terminals.list
 ```

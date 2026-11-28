@@ -1,15 +1,317 @@
+- title: FOSDEM
+  start: 2027-01-30T09:00:00+01:00
+  end: 2027-01-31T18:00:00+01:00
+  location: ULB
+  city: Bruxelles
+  country: Belgium
+  aliases:
+    - FOSDEM 2026
+  url: https://fosdem.org/2027/
+  tags:
+    - geek
+  role: host
+- title: 40C3
+  start: 2026-12-27T09:00:00+01:00
+  end: 2026-12-30T18:00:00+01:00
+  location: Hamburg Messe
+  city: Hamburg
+  country: Germany
+  aliases:
+    - Chaos Communication Congress
+  url: https://events.ccc.de/congress/2026/infos/startpage.html
+  tags:
+    - geek
+- title: 'DWeb atproto.nl Meetup #1'
+  start: 2026-12-04T18:00:00+01:00
+  end: 2026-12-04T21:00:00+01:00
+  location: Internet Archive Europe
+  city: Amsterdam
+  country: Netherlands
+  url: https://atmo.rsvp/p/atproto.nl/e/3myovt5nch42b
+  tags:
+    - geek/DWeb
+    - IAE
+- title: XPUB Try-Out Night
+  start: 2026-11-30T17:00:00+01:00
+  end: 2026-11-30T20:00:00+01:00
+  location: XPUB Studio
+  city: Rotterdam
+  country: Netherlands
+  url: https://pzwiki.wdka.nl/mediadesign/Calendars:XPUB/XPUB_Calendar/30-11-2026_-Event_3
+  tags:
+    - XPUB
+  role: organizer
+- title: Cybersecurity Social
+  start: 2026-11-25T17:00:00+01:00
+  end: 2026-11-25T20:00:00+01:00
+  location: Internet Archive Europe
+  city: Amsterdam
+  country: Netherlands
+  url: https://www.meetup.com/amsterdam-cybersecurity-social/events/317302725/
+  tags:
+    - work
+    - meetup
+  role: organizer
+- title: W1555 Participizza
+  start: 2026-11-21T18:00:00+01:00
+  end: 2026-11-21T22:30:00+01:00
+  location: W1555
+  city: Rotterdam
+  country: Netherlands
+  tags:
+    - food
+    - social
+- title: Tilburg Open Source Day
+  start: 2026-11-21T10:00:00+01:00
+  end: 2026-11-21T17:00:00+01:00
+  location: LocHal
+  city: Tilburg
+  country: Netherlands
+  url: https://lochal.nl/open-source-event-2026
+  tags:
+    - work
+    - IAE
+    - geek
+- title: Building community networks without bosses
+  start: 2026-11-14T16:00:00+01:00
+  end: 2026-11-14T19:00:00+01:00
+  location: Varia
+  city: Rotterdam
+  country: Netherlands
+  url: https://varia.zone/en/2026/rcn/
+  tags:
+    - geek
+    - workshop
+- title: 'Drawing with “obsolete” devices: discovering pen plotters'
+  start: 2026-11-13T14:30:00+01:00
+  end: 2026-11-13T16:00:00+01:00
+  location: Internet Archive Europe
+  city: Amsterdam
+  country: Netherlands
+  url: https://atmo.rsvp/p/internetarchive.eu/e/3myugzzzuysxs
+  tags:
+    - geek
+    - IAE
+    - workshop
+  role: organizer
+- title: 'Hitchhikers Guide to Data Centres: workshop on Decentralised Local LLMs'
+  start: 2026-11-05T17:30:00+01:00
+  end: 2026-11-05T19:00:00+01:00
+  location: Internet Archive Europe
+  city: Amsterdam
+  country: Netherlands
+  url: https://atmo.rsvp/p/internetarchive.eu/e/3mz37frd2xkx5
+  tags:
+    - geek/AI
+    - IAE
+  role: organizer
+- title: Hallucinate – Unbox – Restart
+  start: 2026-10-27T09:00:00+01:00
+  end: 2026-10-29T14:00:00+01:00
+  location: Università Federico II
+  city: Napoli
+  country: Italy
+  aliases:
+    - Game of Tech Winter School 2026
+  url: https://www.gameoftech.eu/eventi/winterschool2026/
+  tags:
+    - geek
+    - winterschool
+- title: Balla Coi Ratti
+  start: 2026-10-25T15:00:00+01:00
+  end: 2026-10-25T18:40:00+01:00
+  location: Aigovo
+  country: Italy
+  aliases:
+    - 'Balla Coi Ratti #2'
+  url: https://tommi.space/balla-coi-ratti-2.jpg
+  lang: it
+  tags:
+    - music
+    - nature
+    - friends
+- title: Premio Tenco 2026
+  start: 2026-10-21T14:00:00+02:00
+  end: 2026-10-24T23:59:59+02:00
+  location: Teatro Ariston
+  city: Sanremo
+  country: Italy
+  aliases:
+    - Rassegna della Canzone d’Autore 2026
+  url: https://www.clubtenco.it/2026-le-targhe-tenco/
+  lang: it
+  tags:
+    - music
+    - Tenco
+  role: staff
+- title: 'It’s not the “Dark Web”: Intro to Tor and Onion Services'
+  start: 2026-10-13T17:30:00+02:00
+  end: 2026-10-13T19:00:00+02:00
+  location: XPUB Studio
+  city: Rotterdam
+  country: Netherlands
+  url: https://pzwiki.wdka.nl/mediadesign/Calendars:XPUB/XPUB_Calendar/13-10-2026_-Event_3
+  tags:
+    - geek
+  role: organizer
+- title: DΩ
+  start: 2026-10-10T20:00:00+02:00
+  end: 2026-10-10T23:00:00+02:00
+  location: Mallegatpark
+  city: Rotterdam
+  country: Netherlands
+  url: https://dohm-event.nl
+  tags:
+    - music
+- title: Conversation on Ethics, Technology, and the Limits of Critique
+  start: 2026-10-09T18:00:00+02:00
+  end: 2026-10-09T20:00:00+02:00
+  location: Internet Archive Europe
+  city: Amsterdam
+  country: Netherlands
+  url: https://luma.com/ylk88aaf
+  tags:
+    - geek
+- title: 'Avoiding the Internet Achilles’ heel: locking the web open with Onion Services'
+  start: 2026-10-08T17:30:00+02:00
+  end: 2026-10-08T19:30:00+02:00
+  location: Internet Archive Europe
+  city: Amsterdam
+  country: Netherlands
+  url: https://luma.com/s64zolbc
+  tags:
+    - geek
+- title: Bodies Write Machines Write Bodies
+  start: 2026-10-02T20:30:00+02:00
+  end: 2026-10-02T23:00+02:00
+  location: Varia
+  city: Rotterdam
+  country: Italy
+  aliases:
+    - 'Extratonal Special #10: Bodies Write Machines Write Bodies'
+  url: https://varia.zone/en/2026/extra-special-10/
+  tags:
+    - music
+- title: GenEtica + J×FIARE
+  start: 2026-09-25T18:00:00+02:00
+  end: 2026-09-27T09:00:00+02:00
+  location: San Servolo
+  city: Venezia
+  country: Italy
+  aliases:
+    - GenEtica meets Jovenes por FIARE
+  tags:
+    - BancaEtica
+- title: Berlin FediDay
+  start: 2026-09-11T10:00:00+02:00
+  end: 2026-09-13T23:59:59+02:00
+  location: c-base
+  city: Berlin
+  country: Germany
+  url: https://berlinfedi.day/en/2026/
+  tags:
+    - geek
+    - conference
+    - Fediverse
+  role: host
 - title: Scambi Festival
-  start: 2026-08-26T10:00:00+02:00
-  end: 2026-08-30T23:59:59+02:00
+  start: 2026-08-26T17:00:00+02:00
+  end: 2026-08-30T14:00:00+02:00
   location: La Pigna
   city: Sanremo
   country: Italy
   lang: it
-  url: https://scambi.org/
+  url: https://scambi.org/2026/
   tags:
     - scambi
     - festival
+- title: Grigliata vegana
+  start: 2026-08-15T12:00:00+02:00
+  end: 2026-08-15T23:59:59+02:00
+  location: Aigovo
+  city: Valle Argentina
+  country: Italy
+  lang: it
+  tags:
+    - rural
+    - friends
+- title: Piña Festival
+  start: 2026-08-08T19:30:00+02:00
+  end: 2026-08-09T01:00:00+02:00
+  location: La Pigna
+  city: Sanremo
+  country: Italy
+  url: https://pinhafestivalsanremo.com/
+  tags:
+    - music
   role: staff
+- title: Anti Social Social Park
+  start: 2026-07-31T15:00:00+02:00
+  end: 2026-08-02T23:59:59+02:00
+  location: Acropoli Etrusca
+  city: Volterra
+  country: Italy
+  url: https://www.antisocialsocialpark.it/
+  tags:
+    - festival
+    - music
+    - lab
+- title: Rock in the Casbah
+  start: 2026-07-28T21:00:00+02:00
+  end: 2026-07-28T23:30:00+02:00
+  location: La Pigna
+  city: Sanremo
+  country: Italy
+  tags:
+    - music
+  lang: it
+- title: Entroterraneo Festival
+  start: 2026-07-24T18:00:00+02:00
+  end: 2026-07-26T23:59:59+02:00
+  location: Govo Ligure
+  city: Val Bormida
+  country: Italy
+  lang: it
+  url: https://entroterraneo.it/
+  tags:
+    - festival
+    - music
+    - friends
+- title: Anniversario Strage via d’Amelio
+  start: 2026-07-19T19:00:00+02:00
+  end: 2026-07-19T22:30:00+02:00
+  location: Ville confiscate
+  city: Bordighera
+  country: Italy
+  url: https://tommi.space/2026-libera-19-luglio.jpg
+  lang: it
+  tags:
+    - libera
+- title: Assemblea No Kings Italy
+  start: 2026-07-18T11:00:00+02:00
+  end: 2026-07-18T13:30:00+02:00
+  location: Palazzo Ducale
+  city: Genova
+  country: Italy
+  url: https://peertube.uno/w/aL2S8J8QrYxNm89RbiKndT
+  lang: it
+  tags:
+    - assembly
+    - politics
+- title: Reclaim The Tech
+  start: 2026-07-16T15:00:00+02:00
+  end: 2026-07-18T23:59:59+02:00
+  location: Giardini Luzzati, Palazzo Ducale
+  city: Genova
+  country: Italy
+  lang: it
+  aliases:
+    - Tecnologie e corpi nello spazio pubblico. IA, media sociali e macchine.
+  url: https://tommi.space/2026-rtt-genova.jpg
+  tags:
+    - geek
+    - RTT
+    - lab/ournet
 - title: DWeb Camp
   start: 2026-07-01T09:00:00+02:00
   end: 2026-07-13T23:59:59+02:00
@@ -21,6 +323,15 @@
     - geek
     - DWeb
   role: staff
+- title: Mozilla.ai - Own your AI agent
+  start: 2026-06-25T14:00:00+02:00
+  end: 2026-06-25T15:30:00+02:00
+  location: Internet Archive Europe
+  city: Amsterdam
+  url: https://luma.com/rfujxz40
+  tags:
+    - geek
+  country: Netherlands
 - title: INC Exit Fest
   start: 2026-06-24T09:00:00+02:00
   end: 2026-06-26T18:00:00+02:00
@@ -28,6 +339,15 @@
   city: Amsterdam
   country: Netherlands
   url: https://networkcultures.org/geert/events/incs-exit-fest/
+  tags:
+    - geek
+- title: The Web You Want
+  start: 2026-06-10T12:30:00+02:00
+  end: 2026-06-10T19:00:00+02:00
+  location: Medialounge, Amstel Campus
+  city: Amsterdam
+  country: Netherlands
+  url: https://the-web-you-want.org/
   tags:
     - geek
 - title: Hyperlink
@@ -171,6 +491,7 @@
   location: Snackbar Frieda
   city: Rotterdam
   country: Netherlands
+  url: https://radar.squat.net/en/event/rotterdam/snackbar-frieda/2026-02-13/knitting-our-internet-i-love-free-software-day
   tags:
     - geek
     - lab/ournet

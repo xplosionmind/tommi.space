@@ -1,0 +1,34 @@
+filters:
+  and:
+    - and:
+        - file.ext == "md"
+    - or:
+        - file.tags.containsAny("XPUB")
+        - file.tags.containsAny("XPUB")
+views:
+  - type: cards
+    name: Bird’s eye
+    order:
+      - file.name
+      - description
+      - date
+    sort:
+      - property: updated
+        direction: DESC
+  - type: cards
+    name: WIP
+    groupBy:
+      property: file.tags
+      direction: ASC
+    groupOrder:
+      - - "#XPUB"
+        - "#draft"
+      - - "#XPUB"
+        - "#wip"
+    order:
+      - file.name
+      - description
+      - date
+    sort:
+      - property: updated
+        direction: DESC
