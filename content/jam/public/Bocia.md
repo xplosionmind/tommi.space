@@ -104,7 +104,7 @@ Acknowledging this made me very frustrated mainly for two reasons:
 
 #TODO
 
-- Best practice to back up Podman?
+- Best practice to back up Podman? (see [Podman Container Backups - Fedora Discussion](https://discussion.fedoraproject.org/t/podman-container-backups/124758))
 - local backup
 - remote backup
 - [zrepl - ZFS replication](https://zrepl.github.io/)
@@ -113,16 +113,16 @@ Acknowledging this made me very frustrated mainly for two reasons:
 
 I spent quite some time figuring out the hardware configuration[^2][^3][^4][^5][^6]. Here is what Bocia is made of:
 
-| Component                                    | Price      | Bought on                                                                                                                             |
-| -------------------------------------------- | ---------- | ------------------------------------------------------------------------------------------------------------------------------------- |
-| Case: Jonsbo N3                              | € 140,30   | [Trovaprezzi](https://www.trovaprezzi.it/prezzo_case-alimentatori_jonsbo_n3.aspx?sort=prezzo_totale)                                                 |
-| 4× SATA 6                                    | € 5,00     | [Aliexpress](https://it.aliexpress.com/item/1005007523507363.html)                                                                                  |
+| Component                                    | Price      | Bought on                                                                                                                                          |
+| -------------------------------------------- | ---------- | -------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Case: Jonsbo N3                              | € 140,30   | [Trovaprezzi](https://www.trovaprezzi.it/prezzo_case-alimentatori_jonsbo_n3.aspx?sort=prezzo_totale)                                               |
+| 4× SATA 6                                    | € 5,00     | [Aliexpress](https://it.aliexpress.com/item/1005007523507363.html)                                                                                 |
 | PSU: Chieftec CSN-450C 450W SFX 80 Plus Gold | € 82,70    | [Redgaming](https://redgaming.it/alimentatori/1606-alimentatore-chieftec-csn-450c-450w-sfx-nero-4710713235755.html)                                |
-| Topton N18 + Intel N150                      | € 148,61   | [Aliexpress](https://it.aliexpress.com/item/1005005347552418.html)                                                                                  |
-| 2× RAM 16GB DDR5                             | € 60,00    | [subito.it](https://subito.it)                                                                                                                   |
+| Topton N18 + Intel N150                      | € 148,61   | [Aliexpress](https://it.aliexpress.com/item/1005005347552418.html)                                                                                 |
+| 2× RAM 16GB DDR5                             | € 60,00    | [subito.it](https://subito.it)                                                                                                                     |
 | 2× HDD Seagate Ironwolf NAS 10TB[^7]         | € 491,40   | [Redgaming](https://redgaming.it/hard-disk-35/4880-hdd-seagate-ironwolf-nas-st10000vn000-10tb-sata-iii-256mb-8719706022859.html)                   |
 | UPS: BlueWalker Power Basic VI 1000 STL      | € 78,90    | [Redgaming](https://redgaming.it/gruppi-di-continuita/23203-gruppo-di-continuita-multipresa-bluewalker-power-basic-vi-1000-stl-4260074980691.html) |
-| Total                                        | € 1.006,91 |                                                                                                                                       |
+| Total                                        | € 1.006,91 |                                                                                                                                                    |
 
 [^2]: [Recommended Jonsbo N3 NAS Builds](ttps://nascompares.com/answer/hdd-price-per-tb/)
 [^3]: [DIY NAS 2024 edition](https://blog.briancmoses.com/2024/09/diy-nas-2024-edition-and-econonas.html)

@@ -10,6 +10,10 @@ description: Notes, links, ideas, resources for my talk at Berlin FediDay 2026.
 ---
 Here are my notes, ideas, and the bibliography of <cite>[A Jester’s Guide to the Fediverse](https://ctalx.c-base.org/fediday-2026/talk/WMCETA/)</cite>, my talk at [Berlin FediDay 2026](https://berlinfedi.day/en/).
 
+<div class=embed>
+	<iframe title='A Jester’s guide to the Fediverse - Tommi - FediDay2026' src='https://fair.tube/videos/embed/3yCmqqweEjA29vYfaxGGAY?warningTitle=0&amp;peertubeLink=0' allow=fullscreen sandbox='allow-same-origin allow-scripts allow-popups allow-forms'></iframe>
+</div>
+
 ## Notes
 
 - Going where the people are cool but techno-averse (not techno music but technology) make them **curious** first. Put them in the position where *they are asking you* to join the Fediverse.

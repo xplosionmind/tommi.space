@@ -17,8 +17,7 @@ Il [gabbiere](https://it.wiktionary.org/wiki/gabbiere) è il marinaio che sta ne
 Ascoltandolo in [un piccolo soave concerto al Tenco](https://p.lu/w/tqbCk5fr4CDj6squjJt9Co 'qualche secondo di Francesco Sirianni che canta'), ha parlato di un concetto che sento particolarmente mio, che d’ora in poi descriverò con le sue parole, che gli ho chiesto di ripetermi per poterle registrare a memoria imperitura.
 
 <figure>
-	<audio controls>
-		<source src='/incollocabilita.m4a'>
+	<audio controls src='/incollocabilita.m4a'>
 	</audio>
 	<figcaption>
 		<blockquote><p>L’incollocabilità è quella condizione che fa un po’ parte di chi fa un certo tipo di vita, quindi si muove incessantemente, è quella sensazione di appartenere a tanti luoghi contemporaneamente ma di non appartenere completamente a nessuno di essi.</p>

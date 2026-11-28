@@ -15,7 +15,7 @@ This eulogy is made of two parts, one written by me, and one written by [Holly](
 
 https://youtu.be/eqtZPO7XSKk
 
-> You were so round and shiny, so goofy yet very put together. Since the first moment I met you, I knew I would have spent many hours in your company. When you met my friends, your presence mad our time together even better.
+> You were so round and shiny, so goofy yet very put together. Since the first moment I met you, I knew I would have spent many hours in your company. When you met my friends, your presence made our time together even better.
 >
 > At times, I just found myself staring at you, walking around, glowing with the light, cheerful, ephemeral attitude that made you the most wonderful and relatable digital artefact I have ever known.
 >

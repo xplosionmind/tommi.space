@@ -7,6 +7,7 @@ aliases:
   - CLI
   - Command Line
   - Terminal
+  - Bash
 tags:
   - geek
 description: Useful digital shortcuts I always forget.
@@ -17,6 +18,7 @@ redirect_from:
   - /cheat-sheet/
   - /terminal/
   - /cli/
+  - /bash/
 ---
 ## Miscellaneous
 

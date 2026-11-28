@@ -68,12 +68,12 @@ As Tomminess is based on who Tommi is, some stuff gets old as Tommi, incredibly,
 
 Occasionally, friends of mine I have not been in touch with for quite some time pop up with a message telling me that I remind them so much of some public figure. Below a list:
 
-{% for p in tommiUguale -%}
-	{%- if p.name != blank -%}### {{ p.name }}{% endif %}
-	{% if p.audio != blank -%}<audio controls src='{{ p.audio }}'></audio>{% endif -%}
-	{% if p.image != blank -%}<figure><img src='{{ p.image }}' alt='{{ p.name }}'></figure>{% endif -%}
-	{% if p.description != blank -%}<p>{{ p.description | markdownify }}</p>{% endif -%}
-{% endfor -%}
+{% for p in tommiUguale %}
+{% if p.name != blank %}### {{ p.name }}{% endif %}
+{% if p.audio != blank %}<audio controls src='{{ p.audio }}'></audio>{% endif %}
+{% if p.image != blank %}<figure><img src='{{ p.image }}' alt='{{ p.name }}'></figure>{% endif %}
+{% if p.description != blank %}{{ p.description | markdownify }}{% endif %}
+{% endfor %}
 
 ## Tomminess manifestations
 

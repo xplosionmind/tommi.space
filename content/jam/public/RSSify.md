@@ -17,11 +17,13 @@ redirect_from:
 description: Conversion to RSS, everywhere. It is the right way
 ---
 I am an [RSS](https://en.wikipedia.org/wiki/RSS 'RSS') lover.
+
 If it was up to me, I would use RSS everywhere; but, unfortunately, it is not. Since 99% of the people have no idea what it is, and half of that remaining 1% think it is dead, the 0.5% of us have to find some ways to continue using it for everything everywhere, in order to enlighten the view of the non-geeks (most of the above mentioned 99%) and the skeptics.
 
 ## Philosophy
 
 My dream is for RSS to replace social media.
+
 Of course, it will never happen, and I would be super happy if only the [Fediverse](https://fediverse.party 'Fediverse Party') gained more popularity. I explained in a better way this philosophy by writing about the alternatives to Social Media in [quitsocialmedia.club](https://quitsocialmedia.club/soluzioni 'Quit Social Media').
 
 Mainly, the point is this: let’s use RSS to connect and exploit the power of a [decentralized](https://redecentralize.org/ 'Redecentralize'), [self-owned](https://ownyourdata.foundation/ 'Own Your Data'), possibly even [self-hosted](https://github.com/awesome-selfhosted/awesome-selfhosted 'Awesome Self Hosted') internet.

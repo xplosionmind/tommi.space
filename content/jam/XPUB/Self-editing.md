@@ -1,9 +1,6 @@
 ---
 date: 2025-10-29T15:20:00+02:00
-tags:
-  - uni/XPUB
-  - writing
-  - draft
+tags: [XPUB, writing, draft]
 include: <div class='yellow box'><p>Not to be confused with <cite><a href=/self-editor/>Being a self-editor</a></cite></p></div>
 ---
 Don’t self-edit while you are writing, as it just blocks you. Do <q>ugly-writing</q>, and *then* edit.

@@ -1,9 +1,7 @@
 ---
 date: 2026-04-13T15:01:13+02:00
-tags:
-  - XPUB
-  - wip
-  - learning
+tags: [topic, learning]
+description: Notes, concepts, and insights about Degrowth.
 ---
 Degrowth is about <q>Increasing Well-Being without economic growth</q>.
 
@@ -14,6 +12,6 @@ Degrowth is about <q>Increasing Well-Being without economic growth</q>.
 
 The more I learn about it, the more I want to tie my practice to its principles.
 
-In particular, I want to explore the relation among Permacomputing, Perma-Hybridity, and Degrowth.
+In particular, I want to explore the relation among [Permacomputing](https://permacomputing.net), [Perma-Hybridity](https://networkcultures.org/geert/2024/08/24/principles-of-perma-hybridity/ 'Principles of Perma-Hybridity, Geert Lovink'), and Degrowth.
 
 The last section of the page linked above led me to [The Degrowth Database](), which in turn led me to the [Degrowth Paper Explorer](https://docs.google.com/spreadsheets/d/1C8zZHAx5NufzUUspdYE4FKabQ4Qo0kVWb5ya119BdXA/htmlview 'Degrowth Paper Explorer – Google Sheets'), from which I found <cite>[Weaving a rhizomatic pluriverse: <em>Allin kawsay</em>, the <em>Crianza Mutua</em> Networks, and the Global Tapestry of Alternatives](https://doi.org/10.1080/14747731.2024.2352942)</cite>, that I immediately downloaded and started to read.

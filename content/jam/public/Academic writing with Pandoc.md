@@ -6,13 +6,14 @@ aliases:
   - Long writing in Markdown
 tags:
   - geek
-description: My workflow for academic writing that I uses for my thesis, based on Pandoc, and using Markdown, Zotero, and Obsidian.
-image: https://s3.amazonaws.com/libapps/accounts/109251/Screen_Shot_2017-01-06_at_4.18.48_PM.png
 permalink: /pandoc-workflow/
 redirect_from:
-  - /academic-writing-with-pandoc/
   - /pandoc-paper/
+  - /academic-writing-with-pandoc/
+image: https://s3.amazonaws.com/libapps/accounts/109251/Screen_Shot_2017-01-06_at_4.18.48_PM.png
+description: My workflow for academic writing that I uses for my bachelor’s thesis, based on Pandoc, and using Markdown, Zotero, and Obsidian.
 toc: true
+include: <div class='blue box'>I am now writing <a href=/xpub/thesis/>my master’s thesis</a>, and I am adopting a new workflow. I am keeping notes about it <a href=/xpub/thesis/tools/>here</a>.</div>
 ---
 I wrote [my bachelor thesis](Computer%20Sciences%20Are%20Social%20Sciences.md) in [Markdown](https://en.wikipedia.org/wiki/Markdown 'Markdown in Wikipedia'). I took advantage of [Zotero](https://zotero.org 'Zotero official website') to store and process citations, and I used [Obsidian](https://obsidian.md 'Obsidian official website') as the main editor (exploiting the great [obsidian-citation-plugin](https://github.com/hans/obsidian-citation-plugin 'obsidian-citation-plugin on GitHub') to ease the citing process).
 

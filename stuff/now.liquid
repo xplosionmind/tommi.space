@@ -8,15 +8,13 @@
 	layout: 'sidebar.liquid',
 	ref: 'now',
 	permalink: '/now/',
-	include: "<div class='blue box'>This page is inspired by <a href=https://sive.rs/nowff title='Now page - Derek Sivers'>an initiative</a> by <a href=https://sive.rs title='Derek Sivers’ personal website'>Derek Sivers</a> in 2015. To learn more, visit <a href=https://nownownow.com/about title='About NowNowNow'>nownownow.com</a>, a <a href=https://en.wikipedia.org/wiki/Webring title='Webring on Wikipedia'>webring</a> collecting sites that contain a <code>/now</code> page.</div>",
+	include: "<div class='blue box'>This page is inspired by <a href=https://sive.rs/nowff title='Now page - Derek Sivers'>an initiative</a> that <a href=https://sive.rs title='Derek Sivers’ personal website'>Derek Sivers</a> started in 2015. To learn more, visit <a href=https://nownownow.com/about title='About NowNowNow'>nownownow.com</a>, a <a href=https://en.wikipedia.org/wiki/Webring title='Webring on Wikipedia'>webring</a> collecting websites that contain a <code>/now</code> page.</div>",
 	updated: function (data) {
 		return this.collections.now[0].data.date
 	},
 	eleventyExcludeFromCollections: false,
 }
 ---
-<p>{{ description }}:</p>
-
 {% assign things = collections.now | where: 'data.lang', lang %}
 {% for now in things %}
 		{% if forloop.first %}

@@ -1,12 +1,9 @@
 ---
 date: 2025-10-26T18:38:00+01:00
 updated: 2025-10-26T20:00:00+01:00
-aliases:
-  - Tooling Obsession
-tags:
-  - zen
-  - geek
 location: travelling
+aliases: [Tooling Obsession]
+tags: [zen, XPUB, geek]
 ---
 I have a cursing obsession: my mind always thinks about tools. There is virtually no silver bullet in terms of how I intend to achieve what I have in mind, therefore I am doomed to an insatiable longing for better tools that are often utopistic, and always modelised in my head as much simpler than they actually would be.
 

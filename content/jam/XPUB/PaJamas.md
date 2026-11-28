@@ -2,8 +2,8 @@
 date: 2025-10-10 20:00:00+02:00
 updated: 2026-03-25T15:53:29+02:00
 tags:
-- wip
-- uni/XPUB
+  - wip
+  - XPUB
 wiki_styling: true
 wiki_title: User:Tommi/PaJamas
 description: 💌 The cosiest, cuddliest, craziest personal reader ✍️

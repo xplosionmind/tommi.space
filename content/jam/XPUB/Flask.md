@@ -1,6 +1,6 @@
 ---
 date: 2026-04-07T11:03:52+02:00
-tags: [wip, uni/XPUB, dev/python]
+tags: [XPUB, wip, dev/python]
 ---
 I am *finally* learning a web framework! We are diving into [during the prototyping classes of XPUB Special Issue 30](https://pzwiki.wdka.nl/mediadesign/Prototyping/2025-2026/T3 'Prototyping/2025-2026/T3').
 

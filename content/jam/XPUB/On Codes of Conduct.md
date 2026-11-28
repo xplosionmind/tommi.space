@@ -1,7 +1,7 @@
 ---
 date: 2026-01-14T12:03:03+01:00
 updated: 2026-09-07T13:00:00+02:00
-tags: [wip, sociality]
+tags: [XPUB, wip, sociality]
 permalink: /coc/
 wiki_title: User:Tommi/Codes of Conduct
 ---

@@ -18,7 +18,7 @@ page 16:
 
 > Baran’s concept had the same centrifugal character that defines the Internet today. At its most basic, what this book calls the <u>centrifugal</u> approach is to flatten established hierarchies and put power and responsibility at the nodal level so that each node is equal. Baran’s network focused on what he called <u>user to user rather than … centre-to-centre operation</u>.
 
-Even if it was economically extremely convenient (60M$ instead of 2B$ per year), AT&T refused to invest in digital communication technologies.
+Even if it was economically extremely convenient (60M USD instead of 2B USD per year), AT&T refused to invest in digital communication technologies.
 
 Scientific advancement and research perceived as the new frontier for modern warfare, at which the Soviets succeeded way more than the US up to the late 50s. RAND comes into play: <q>a degree of intellectual freedom which is … unique</q>.
 
@@ -56,7 +56,7 @@ In 1995 Netscape went public with the largest IPO ever.
 
 > For the first few years of its existence the Web was <q>defined by nothing more than specifications stored on some disk sitting around somewhere at CERN</q>.
 
-> When the early developers of www software met in early 1994 for a <q>www wizards’ workshop</q>, Berners-Lee proposed the idea of a consortium to oversee the future direction of the Web. The www Consortium, known as <q>W3C</q>, was formed to promote <u class='double'>interoperability</u> and <u>standardization</u> of web technologies.
+> When the early developers of www software met in early 1994 for a <q>www wizards’ workshop</q>, Berners-Lee proposed the idea of a consortium to oversee the future direction of the Web. The www Consortium, known as <q>W3C</q>, was formed to promote <u class=double>interoperability</u> and <u>standardization</u> of web technologies.
 
 ## Stallman and proprietary software
 

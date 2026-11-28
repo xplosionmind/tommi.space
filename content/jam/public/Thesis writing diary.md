@@ -6,7 +6,6 @@ tags:
   - zen
   - log
 location: CFZ
-toc: false
 ---
 Up to this morning I was completely lost, confused, and bummed up by my total inability of figuring out my [Thesis](Computer%20Sciences%20Are%20Social%20Sciences.md): I knew the general topics I intended to address, but I was totally clueless about the framework within which I should have placed all of this stuff.
 

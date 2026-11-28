@@ -89,14 +89,15 @@ sitemap:
 		<h2 class='wide center' lang=en>Guestbook</h2>
 		<form
 			id=guestbook-form
-			action=https://guestbook.tommi.space/guestbook/1/submit
+			action=https://guestbooks.pan.rent/guestbook/1/submit
 			method=post
-			class='vertical flex'>
+			class='wide vertical flex'>
 			<input
 				type=text
 				id=name
 				name=name
 				placeholder='Il tuo nome'
+				maxlength=200
 				required>
 			<input
 				type=url
@@ -107,6 +108,7 @@ sitemap:
 				id=text
 				name=text
 				placeholder='Lascia qui il tuo messaggio. (Markdown supportato)'
+				maxlength=2500
 				rows=4
 				required></textarea>
 			<label for=challengeQuestionAnswer>Prova che sei umanə: scrivi “Italia” in inglese:</label>

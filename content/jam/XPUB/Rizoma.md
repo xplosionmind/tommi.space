@@ -2,6 +2,7 @@
 date: 2025-11-12T14:01:00+01:00
 tags:
   - music/song
+  - XPUB
 location: XPUB studio
 lang: it
 ---

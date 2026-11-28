@@ -2,9 +2,9 @@
 date: 2026-01-21T11:00:00+01:00
 updated: 2026-05-27T16:41:00+02:00
 aliases: [DUO student financing]
-tags: [wip, bureaucracy/nl]
+tags: [bureaucracy/nl]
 permalink: /duo/
-description: Notes on getting student funding in the Netherlands.
+description: Notes on getting student funding in the Netherlands. Please do not take this as official and reliable sources, refer to the official website for certain and updated information.
 wiki_title: User:Tommi/DUO
 ---
 {{ description }}

@@ -1,15 +1,10 @@
 ---
 date: 2025-10-09T19:00:00+01:00
 updated: 2025-12-12T11:30:00+01:00
-wiki_title: Proof of Enrollment
-tags:
-  - uni/XPUB
-  - bureaucracy
-aliases:
-  - XPUB Proof of Enrollment
-  - RUAS Proof of Enrollment
-  - HR Proof of Enrollment
+aliases: [XPUB Proof of Enrollment, RUAS Proof of Enrollment, HR Proof of Enrollment]
+tags: [XPUB, bureaucracy]
 permalink: /xpub/proof-enrollment/
+wiki_title: Proof of Enrollment
 ---
 At the highest level, the parent institution XPUB is part of is the Rotterdam University of Applied Sciences (RUAS), or Hogeschool Rotterdam (HR). To get a proof of enrollment, it’s necessary to go through the steps of this bureaucratic monster, and it’s confusing but actually quite straightforward. Hopefully, this page will help.
 

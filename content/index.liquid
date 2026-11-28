@@ -106,14 +106,15 @@ head: '<noscript><style>#scrollToMain{display: none;}</style></noscript>'
 		<h2 class='wide center'>Guestbook</h2>
 		<form
 			id=guestbook-form
-			action=https://guestbook.tommi.space/guestbook/1/submit
+			action=https://guestbooks.pan.rent/guestbook/1/submit
 			method=post
-			class='vertical flex'>
+			class='wide vertical flex'>
 			<input
 				type=text
 				id=name
 				name=name
 				placeholder='Your name'
+				maxlength=200
 				required>
 			<input
 				type=url
@@ -124,6 +125,7 @@ head: '<noscript><style>#scrollToMain{display: none;}</style></noscript>'
 				id=text
 				name=text
 				placeholder='Leave your message here. (Markdown supported)'
+				maxlength=2500
 				rows=4
 				required></textarea>
 			<label for=challengeQuestionAnswer>Prove you are human: what country is Tommi from?<br><small>Hint: the only non-English language in tommi.space home.</small></label>

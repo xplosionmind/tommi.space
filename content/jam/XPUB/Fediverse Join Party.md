@@ -1,10 +1,14 @@
 ---
 date: 2026-04-15T15:12:00+02:00
 updated: 2026-05-20T15:44:02+02:00
-tags: [XPUB, wip, fediverse]
+tags:
+  - XPUB/PMOMM
+  - fediverse
+  - idea
 permalink: /fediverse-party/
-redirect_from: [/fediverse-join-party/]
-description: "[A Project that May Or May not be Made](https://tommi.space/pmomms) to involve people in [the Fediverse](https://jointhefediverse.net/)."
+redirect_from:
+  - /fediverse-join-party/
+description: A [Project that May Or May not be Made](/pmomms/) to involve people in [the Fediverse](https://jointhefediverse.net/).
 toc: true
 ---
 {{ description }}

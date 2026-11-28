@@ -4,8 +4,8 @@ updated: 2026-02-21T08:12:22+02:00
 location: XPUB studio
 permalink: /creativity/
 tags:
-- topic
-- uni/XPUB
+  - topic
+  - XPUB
 ---
 
 What does it mean to be “creative” in the era of mass <q>content creation</q>? At the beginning of <cite>[Uncreative Writing: Managing language in the digital age](https://openlibrary.org/books/OL28960703M/Uncreative_Writing)</cite>, [Kenneth Goldsmith](https://monoskop.org/Kenneth_Goldsmith) paraphrases Douglas Huebler, writing:

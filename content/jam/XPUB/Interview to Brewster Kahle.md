@@ -1,17 +1,20 @@
 ---
 date: 2025-09-25 16:30:00+02:00
+updated: 2026-03-30T06:41:15Z
 location: Internet Archive Europe, Amsterdam
-tags:
-- draft
-- uni/xpub
-updated: '2026-03-30T06:41:15Z'
+tags: [XPUB, draft]
+description: For the occasion of [the second radio show](https://www.mixcloud.com/radiowormrotterdam/xpub-presents-protocols-feedback-writingmachines-29092025/) of [Special Issue 28](https://issue.xpub.nl/28/), I interviewed [Brewster Kahle](https://en.wikipedia.org/wiki/Brewster_Kahle), founder of the [Internet Archive](https://archive.org). I also interviewed his wife, Mary Austin, about her marvellous work on punctuation, and her interview is [here](Interview%20to%20Mary%20Austin.md).
 wiki_title: Interview to Brewster Kahle
 ---
-For the occasion of [the second radio show](https://www.mixcloud.com/radiowormrotterdam/xpub-presents-protocols-feedback-writingmachines-29092025/) of [Special Issue 28](https://issue.xpub.nl/28/), I interviewed [Brewster Kahle](https://en.wikipedia.org/wiki/Brewster_Kahle), founder of the [Internet Archive](https://archive.org). I also interviewed his wife, Mary Austin, about her marvellous work on punctuation, and her interview is [here](Interview%20to%20Mary%20Austin.md).
+{{ description }}
 
-[Here is the audio of the entire interview to Brewster](https://archive.org/details/interview-brewster-kahle-xpub-si28).
+Here is the audio of the entire interview to Brewster:
 
-## Full transcription
+<div style='display: flex;justify-content: center;'>
+	<iframe src=https://archive.org/embed/interview-brewster-kahle-xpub-si28/2025.09.25+Interview+to+Brewster+Kahle.mp3 width=500 height=30 title='Interview to Brewster Kahle'></iframe>
+</div>
+
+## Transcription
 
 Tommi: <q>Here is Tommi, recording from the Internet Archive Europe’s newly founded headquarters. The organization has been existing since 2004 already. And I am together with Brewster Kahle, its founder, and I have the honour to interview him today and get him out of his comfort zone a little, because we are gonna experiment. And the first question I want to ask you, it’s more about your approach to your information and knowledge management. Because as a person who founded the greatest and biggest digital library in the world, or the biggest library at all in the world, I was wondering, how do you handle so much inflow of information and, in particular, how do you take notes?</q>
 
@@ -94,26 +97,26 @@ Merged outputs, following the structure `article` + `adjective` + `noun` + `verb
 
 <div class=output>
 
-> The\
-> new\
-> realization\
-> publishing\
-> a\
-> free\
-> feeling\
+> The  
+> new  
+> realization  
+> publishing  
+> a  
+> free  
+> feeling  
 > publishing
 
-> the\
-> new\
-> education\
-> pushing out\
-> the\
-> inky black\
-> Internet\
-> pushing out\
-> the\
-> equally\
-> open source software\
+> the  
+> new  
+> education  
+> pushing out  
+> the  
+> inky black  
+> Internet  
+> pushing out  
+> the  
+> equally  
+> open source software  
 > wasn’t \[a new problem\]
 
 </div>

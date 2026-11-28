@@ -6,7 +6,7 @@ description: Various Fediverse information, tips, and accounts worth following.
 ---
 The Fediverse is a decentralized ensemble of social networking apps (more below).
 
-I am extremely happy many of my friends are finally joining the Fediverse, therefore I am collecting here several info, so that they can easily retrieve it and feel at home in this new awesome platform.
+I am extremely happy many of my friends are finally joining the Fediverse, therefore I am collecting here several pieces of information, so that they can easily retrieve it and feel at home in this new awesome platform.
 
 <div class='yellow box'>
 

@@ -29,15 +29,11 @@ Here are mine:
 
 ## The Tool Library
 
-![The Tool Library](The%20Tool%20Library.md)
+![Toolitheque](Toolitheque.md)
 
 ## <em lang=it>L’Almanacco del Giorno</em>
 
-#TODO Complete [L’Almanacco del Giorno](L’Almanacco%20del%20Giorno.md)
-
-## Playing with metaphors
-
-#TODO Decentralization metaphors — Fediverse Proselitism and Open Internet advocacy
+![L’Almanacco del Giorno](../public/L’Almanacco%20del%20Giorno.md)
 
 ## Original research project ideas from when I joined XPUB
 

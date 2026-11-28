@@ -1,19 +1,18 @@
 ---
+title: Winterrail 2025/26
 date: 2025-11-12T22:14:00+01:00
 updated: 2025-12-31T17:29:16+01:00
-title: Winterrail 2025/26
-aliases:
-  - Interrail December 2025
-tags:
-  - travel
-description: Preparing and experiencing a month-long trip in Paris, Barcelona, Marseille, Sanremo (home for Christmas), Hamburg (Congress), Berlin, then Rotterdam, between December 2025 and January 2026.
+aliases: [Interrail December 2025]
+tags: [travel]
 permalink: /2025/winterrail/
+redirect_from: [/winterrail-2526/, /interrail/2025/]
 image: /assets/winterrail-2526.png
+description: Preparing and experiencing a month-long trip in Paris, Barcelona, Marseille, Sanremo (home for Christmas), Hamburg (Congress), Berlin, then Rotterdam, between December 2025 and January 2026.
 toc: true
 ---
 Between the end of 2025 and the first few days of 2026, I am going to:
 
-- Barcelona, on the weekend of the 13-14, to participate in the meeting between [GenEtica](https://www.bancaetica.it/git/genetica/?tab=chi-siamo 'GenEtica sul sito di Banca Etica') and [JóvenesxFiare](https://www.fiarebancaetica.coop/jovenesxfiare/).
+- Barcelona, on the weekend of the 13–14, to participate in the meeting between [GenEtica](https://www.bancaetica.it/git/genetica/?tab=chi-siamo 'GenEtica sul sito di Banca Etica') and [Jóvenes×Fiare](https://www.fiarebancaetica.coop/jovenesxfiare/).
 - Riva Ligure (Sanremo), my hometown, for Christmas
 - Hamburg, for [39C3](https://events.ccc.de/congress/2025/infos/startpage.html), from the 26th until the 31st of December
 - ~~Berlin for New Year’s eve~~. I got sick and it was time to go back home.
@@ -28,6 +27,7 @@ I bought a discounted 5-days Interrail ticket last summer, and I believe this is
 		allow=geolocation
 		allowfullscreen
 	></iframe>
+</div>
 
 ## Travel log
 

@@ -12,7 +12,7 @@ permalink: /db-pa/
 redirect_from:
   - /database-pubblica-amministrazione-trasparente/
   - /idea-db-pa/
-toc: false
+lang: it
 ---
 Stamattina svegliandomi mi sono arrabbiato pensando che è assurdo e snervante riconoscere quanto difficile sia capire a chi il Comune di Sanremo dia fondi per fare cose. Quanto più semplice e bello e figo sarebbe se fosse possibile cercare, filtrare e riordinare i dati riguardanti le entrate e le uscite delle istituzioni italiane?
 

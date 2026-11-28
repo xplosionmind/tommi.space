@@ -1,8 +1,11 @@
 ---
 date: 2025-06-05T08:33:49+02:00
 updated: 2025-10-27T12:32:00+01:00
-aliases: [Rent in the Netherlands, Rent in Rotterdam]
-tags: [wip, place/Rotterdam]
+aliases:
+  - Rent in the Netherlands
+  - Rent in Rotterdam
+tags:
+  - place/Rotterdam
 permalink: /rotterdam/rent/
 description: Annotations, suggestions, tips, and offloading about the arduous endeavour of finding a place to live in the Netherlands.
 ---
@@ -69,6 +72,12 @@ Some flats may be published and appear as ready for rent, even though they are n
 - [Funda](https://www.funda.nl/)
 - [Pararius](https://www.pararius.com) (I think it’s owned by the same company that owns Huurwoningen, no idea why they have two websites)
 - [StudentenWoningWeb](https://studentenwoning.mijndak.nl)
+
+## Art Residencies
+
+Thanks to a friend, I found out that <cite>[Stichting B.a.d.](https://www.foundationbad.nl/)</cite> has three [guest studios](https://www.foundationbad.nl/guest-studios/) where artists can apply for a residency for up to six months, at a price of €450 per month.
+
+I applied and got selected for September 2026–January 2027^[See [my now page for that period](/now#2025-09-23).], but I stayed only for the first month because I found a more stable home from October onwards.
 
 ## Anticrack/Antisquat
 

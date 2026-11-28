@@ -1,14 +1,10 @@
 ---
 date: 2020-12-24T01:00:00+01:00
 updated: 2023-11-05T22:33:49+01:00
-aliases:
-  - Backup
-tags: [geek]
+aliases: [Backup]
+tags: [geek, draft/revise]
+redirect_from: [/images/, /backups/, /backup/]
 description: Notes concerning storage management, viable solutions and systems testing
-redirect_from:
-  - /backup/
-  - /backups/
-  - /images/
 ---
 In the 21<sup>st</sup> century, storing information storage a major challenge. It is difficult to properly preserve personal data and memories, especially given the privacy and ethical concerns surrounding potential solutions. Although I am not an expert with enough time to devote to these issues, I am still quite interested in them and will share some thoughts here. I still carry the anxiety of two traumatic [data losses](Data%20loss.md), which makes everything more difficult, but more important.
 
