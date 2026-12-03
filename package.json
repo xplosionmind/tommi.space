@@ -43,8 +43,7 @@
 	},
 	"homepage": "https://tommi.space/",
 	"dependencies": {
-		"@11ty/eleventy": "^3.1.8",
-		"@11ty/eleventy-dev-server": "^3.0.0-alpha.17",
+		"@11ty/eleventy": "^4.0.0-alpha.12",
 		"@11ty/eleventy-fetch": "^6.0.1",
 		"@11ty/eleventy-img": "^7.1.1",
 		"@11ty/eleventy-plugin-syntaxhighlight": "^5.0.2",
