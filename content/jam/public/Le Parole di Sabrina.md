@@ -1,5 +1,5 @@
 ---
-date: 2022-06-01T8:55:40+02:00
+date: 2022-06-01T08:55:40+02:00
 description: Parole che Sabrina ama usare o che continuamente critica
 permalink: /parole-sabrina/
 lang: it

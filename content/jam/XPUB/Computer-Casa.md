@@ -2,7 +2,7 @@
 date: 2026-10-01T12:13:00+02:00
 updated: 2026-10-05T15:26:17+02:00
 aliases: [Walk-in Computer Case, Building a Human-sized Computer Case]
-tags: [XPUB, wip, DIY]
+tags: [XPUB, wip, diy]
 description: This is both a ~~rapid~~ prototype and [a workshop for XPUB2](https://pzwiki.wdka.nl/mediadesign/Calendars:XPUB/XPUB_Calendar/05-10-2026_-Event_3) with the purpose of collectively making a **human-size computer case** that you can walk in!
 toc: true
 ---
