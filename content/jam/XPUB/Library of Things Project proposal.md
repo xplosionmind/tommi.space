@@ -4,7 +4,7 @@ updated: 2026-11-23T20:31:19+01:00
 aliases: [XPUB Project proposal, Tool Library, Library of Things, Attrezzoteca]
 tags: [XPUB]
 permalink: /xpp/
-redirect_from: [/xpub/project/proposal/, /xpub/project/, /library-of-tools-project-proposal/]
+redirect_from: [/xpub/project/proposal/, /xpub/project/, /toolitheque/, /lot/, /library-of-tools-project-proposal/]
 description: Tommi’s Graduation Project Proposal for the Experimental Publishing Master Degree. It focuses on the making of a “Library of Things”, pursuing a threefold purpose. At its core, it intends to challenge the notion of individual private property by fostering the creation, maintenance, and curation of a collection of collectively-owned items, nurturing physical commons. Furthermore, it invites the citizenship to question power dynamics and dependence on digital tools by controlling and maintaining the infrastructure the Library relies on. Within this frame, sharing objects will also be practised playfully and artistically, by experimenting with unconventional shapes a LoT may take.
 wiki_title: User:Tommi/Project/Proposal
 toc: true
@@ -65,12 +65,15 @@ What if the Library of Things is neither a physical space nor a piece of softwar
 	- Gathering information on existing Libraries of Things around the world and contacting (possibly visiting) them.
 	- Initial software configuration and installation tests
 - January and February 2027:
+	- Gathering information on existing Libraries of Things around the world and contacting (possibly visiting) them.
 	- Biweekly online meetings with Toolholders in Sanremo to organise the pilot
-	- Drafting leaflets and producing informative material 
+	- Drafting leaflets and producing informative material
+	- 
 - March 2027, Toolitheque pilot in La Pigna neighbourhood, Sanremo (IT):
 	- Setting up and running a Library of Tools
 	- Hosting weekly DIY and digital literacy workshops
 	- Interviewing local inhabitants who donate/loan things, through an ethnographic survey
+	- Possibly hosting other Italian LoTs maintainers and interviewing them in public events.
 - April 2027:
 	- Sorting and analysing findings from ethnographic research
 - May and June 2027:
@@ -104,7 +107,7 @@ The term <q>Stakeholder</q> carries a connotation close to business language. He
 
 | Category                                            | Toolholders                                                                                                                                                                                                                                                                                                      | Role                                                                         |
 | --------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------- |
-| Libraries of Things in the wild                     | [LUMA](https://instagram.com/p/DerjmcKjlV0/) (Loro Piceno), [Leila](https://leila.srl/) (North Italy), [PostPost](https://postpostpost.it/) (Torino), [WegGeefWinkel](https://wgwrotterdam.nl) (Rotterdam), ???                                                                                                  | Learning about other LoT’s practices and exploring potential collaborations. |
+| Libraries of Things in the wild                     | [LUMA](https://instagram.com/p/DerjmcKjlV0/) (Loro Piceno), [Leila](https://leila.srl/) (North Italy), [PostPost](https://postpostpost.it/) (Torino), [WegGeefWinkel](https://wgwpodium.nl) (Rotterdam), ???                                                                                                     | Learning about other LoT’s practices and exploring potential collaborations. |
 | Spaces, organisations, and collectives in Rotterdam | [Snackbar Frieda](https://prikbord.page/en/venues/snackbar-frieda/ 'Snackbar Frieda – prikbord.page'), [Varia](https://varia.zone/), [V2](https://v2.nl/)                                                                                                                                                        | Workshops, experiments, interviews.                                          |
 | LoT software developers                             | [Inventaire](https://inventaire.io), <cite>alot</cite> (Delta Chat), [Leila App](https://leila.srl/gestionale-e-web-app/)                                                                                                                                                                                        | Evaluating software solutions for LoT pilot.                                 |
 | Decentralised FOSS hosting                          | [p2panda](https://p2panda.org), [Delta Chat](https://delta.chat/), [Co-op Cloud](https://coopcloud.tech), [Deux Fleurs](https://deuxfleurs.fr)                                                                                                                                                                   | Software hosting options and tools for federation.                           |

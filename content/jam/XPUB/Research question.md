@@ -8,6 +8,12 @@ description: My notes from understanding what a research question is and documen
 ---
  {{ description }}
 
+How does the digital side influence the making of LoT? Taking back the means of serving! Prefigurative permacomputing.
+
+<p class=date id=2026-12-09><time datetime=2026-12-09T16:56:52+01:00>Wednesday 9 December 2026</time></p>
+
+Can shared maintenance of _physical_ commons foster communal maintenance of _digital_ commons? Most specifically, can a local community-owned initiative like a Library of Things incentivise its members and participants to develop awareness and technical skills concerning autonomous digital services?
+
 <p class=date id=2026-11-08><time datetime=2026-11-08T14:46:40+01:00>Sunday 8<sup>th</sup> November 2026</time></p>
 
 Based on [the feedback Lidia gave me Thursday 29<sup>th</sup> October](2026.10.29%20XPUB%20Thesis%20Feedback%20Session.md), I am now turning a claim/argument that I made in the [thesis outline](XPUB%20Thesis%20Outline%20(old).md) into a question:

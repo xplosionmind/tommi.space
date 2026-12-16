@@ -71,6 +71,13 @@ Migrating is probably not worth the trouble, since [the archive of all my newsle
 
 I will sit this one out, and I will just install Listmonk from scratch on the new server.
 
+### Bot detection
+
+I should add two layers of verification to prevenire malicious bots from signing up to the newsletter.
+
+- [CAPTCHA](https://reacherdocs.no2bounce.com/)
+- Email address verification, possibly using [*Reacher*](https://reacher.email/)
+
 ## Ghost
 
 I have never struggled more with anything technical than I have with this Ghost migration. The steps that follow are the outcome of months of frustration and hours of troubleshooting.

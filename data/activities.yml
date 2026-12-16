@@ -9,7 +9,17 @@
   url: https://fosdem.org/2027/
   tags:
     - geek
-  role: host
+  role: guest
+- title: Xtraterrestrial Zine Fair
+  start: 2027-02-06T11:00:00+01:00
+  end: 2027-02-07T18:00:00+01:00
+  url: https://xtraterrestrial.space/
+  location: Dokhuis
+  city: Rotterdam
+  country: Netherlands
+  aliases:
+    - Extraterrestrial Zine Fair
+  role: guest
 - title: 40C3
   start: 2026-12-27T09:00:00+01:00
   end: 2026-12-30T18:00:00+01:00
@@ -21,6 +31,58 @@
   url: https://events.ccc.de/congress/2026/infos/startpage.html
   tags:
     - geek
+- title: Scambi Night
+  start: 2026-12-23T20:00:00+01:00
+  end: 2026-12-23T23:59:59+01:00
+  location: Piña Social Club
+  city: Sanremo
+  country: Italy
+  url: https://scambi.org/
+  lang: it
+  tags:
+    - Scambi
+- title: Aperitivo sociale e socievole
+  start: 2026-12-23T17:00:00+01:00
+  end: 2026-12-23T20:00:00+01:00
+  location: Piazza Cassini 10/11
+  city: Sanremo
+  country: Italy
+  url: https://scambi.org/
+  lang: it
+  tags:
+    - Scambi
+- title: APPOSTO, primo incontro
+  start: 2026-12-20T18:00+01:00
+  end: 2026-12-20T19:30+01:00
+  location: Piazza Cassini 10/11
+  city: Sanremo
+  country: Italy
+  url: https://apposto.scambi.org/
+  lang: it
+  tags:
+    - XPUB
+    - Scambi
+  role: host
+- title: PZI Winter Party
+  start: 2026-12-16T16:30:00+01:00
+  end: 2026-12-16T19:30:00+01:00
+  location: Piet Zwart Institute
+  city: Rotterdam
+  country: Netherlands
+  url: https://pzwiki.wdka.nl/mediadesign/Calendars:XPUB/XPUB_Calendar/16-12-2026_-Event_1
+  tags:
+    - XPUB
+- title: Borrel
+  start: 2026-12-11T16:00:00+01:00
+  end: 2026-12-12T19:00:00+01:00
+  location: Internet Archive Europe
+  city: Amsterdam
+  country: Netherlands
+  url: https://luma.com/qqp6ydlv
+  tags:
+    - geek/DWeb
+    - IAE
+  role: host
 - title: 'DWeb atproto.nl Meetup #1'
   start: 2026-12-04T18:00:00+01:00
   end: 2026-12-04T21:00:00+01:00
@@ -31,6 +93,17 @@
   tags:
     - geek/DWeb
     - IAE
+  role: host
+- title: Sounds of Earth (Horse)
+  start: 2026-12-01T19:00:00+01:00
+  end: 2026-12-01T21:00:00+01:00
+  location: WORM
+  city: Rotterdam
+  country: Netherlands
+  url: https://worm.org/production/sounds-of-earth-horse-a-live-radio-performance/
+  tags:
+    - XPUB
+    - radio
 - title: XPUB Try-Out Night
   start: 2026-11-30T17:00:00+01:00
   end: 2026-11-30T20:00:00+01:00

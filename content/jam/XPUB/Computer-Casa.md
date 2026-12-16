@@ -1,6 +1,6 @@
 ---
 date: 2026-10-01T12:13:00+02:00
-updated: 2026-10-05T15:26:17+02:00
+updated: 2026-12-08T10:16:02+01:00
 aliases: [Walk-in Computer Case, Building a Human-sized Computer Case]
 tags: [XPUB, wip, diy]
 description: This is both a ~~rapid~~ prototype and [a workshop for XPUB2](https://pzwiki.wdka.nl/mediadesign/Calendars:XPUB/XPUB_Calendar/05-10-2026_-Event_3) with the purpose of collectively making a **human-size computer case** that you can walk in!
@@ -273,3 +273,42 @@ Prototyping feedback with Manetta, Barbs, and Lea.
 - How can people have a say in the construction of the case? How can they have a say through physical building?
 - How do people get invited to participate? A facilitation method
 - What stories get told?
+
+<p class=date id=2026-11-30><time datetime=2026-11-30T17:00:00+01:00>Monday 30<sup>th</sup> November 2026</time></p>
+
+## Version 2
+
+I completely dismantled and rebuilt <cite>Computer-Casa</cite> from scratch to make <cite>[E.L.I.Z.A.](E.L.I.Z.A..md)</cite>.
+
+I did it because Raymond from the Wood Station suggested to use three-way angulars made in the Metal Station by students as an exercise.
+
+<figure>
+	<img src=/assets/eliza-metal-angulars.jpg alt='Many metal angulars stored in a corner of the Metal Station.'>
+</figure>
+
+They fit my purpose *almost* perfectly, because the standard dimension of the poles was around 3 millimetres too thick to fit in the angulars. I used a dedicated machine to shave the poles.
+
+<figure>
+	<video src=/eliza-poles-shaving.mp4 type=video/mp4 alt='The poles being shaved in a dedicated machine in the Wood Station.' controls></video>
+</figure>
+
+As the poles became slimmer, they inevitably gained a little wiggle room in the metal enclosure of the angular. To properly secure them, I had to drill holes in the angulars, then insert screws to block the poles in the angular.
+
+<figure>
+	<img src=/assets/eliza-angular-drilling.jpg alt='A special drill that can make holes in metal.'>
+</figure>
+
+### Wooden sign
+
+I bought a 1200×600×60mm plywood slab, and I engraved [the <q>E.L.I.Z.A.</q> logo and caption](https://git.xpub.nl/tommi/eliza/src/branch/main/public/eliza-engrave.svg 'eliza-engrave.svg in the eliza software repository on git.xpub.nl') on it. I set power to 100% and speed to 30%. This made the process so long that after 150 minutes I had to stop engraving because the DigiLab was closing. I continued the following day, by using the same source SVG file, but instructing the laser to engrave from above rather than from below. The engraving was completed successfully, even though the final result showed a 1-2 mm gap in the junction.
+
+<figure>
+	<img src=/assets/eliza-engraving-gap.jpg alt='The laser engraver filling the gap between the two sections of the engraving'>
+</figure>
+
+Finally, I drilled six holes in the topmost part of the sign, I passed a twine through them, and I used it to hang the sign to the wooden structure.
+
+
+<figure>
+	<img src=/assets/eliza-sign.jpg alt='E.L.I.Z.A. at the Try Out Night.'>
+</figure>

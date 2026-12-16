@@ -8,6 +8,22 @@ description: This is a reverse-chronological log of my research, discoveries, id
 ---
 {{ description }}
 
+<p class=date id=2026-12-02><time datetime='2026-12-02T15:21:09+01:00'>Wednesday 2<sup>nd</sup> December 2026</time></p>
+
+[**Mock assessment**](https://pzwiki.wdka.nl/mediadesign/Calendars:XPUB/XPUB_Calendar/02-12-2026_-Event_3 '2 December 2026 – XPUB Calendar'):
+
+- Cecilia: this makes me think of community libraries, the community-builiding is super interesting, what is the long-term viability? What would be the continuous involvement of the community? How and would it be self sustaining?
+- Marco: e.g. Brondi, from a design standpoint some initiatives, devices, and apps are not made with accessibility in mind. Instead, focused on appeal and removing friction. Design task: how would a LoT be appealing to people?
+- Cecilia: repair cafés, community bike repair shops.
+
+
+<p class=date id=2026-11-23><time datetime=2026-11-23T23:51:50+01:00>Monday 23<sup>rd</sup> November 2026</time></p>
+
+<div class=flex>
+	<a class='razzmatazz button' href=/xpp/ >Project proposal</a>
+	<a class='blue button' href=/xto/ >Thesis outline</a>
+</div>
+
 <p class=date id=2026-11-09><time datetime=2026-11-09T11:51:50+01:00>Monday 9<sup>th</sup> November 2026</time></p>
 
 [PRS Feedback](Computer-Casa.md#2026-11-09) with Manetta, Lea, Barbs, and Youjung.
