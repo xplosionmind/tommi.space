@@ -1,0 +1,158 @@
+@font-face {
+	font-family: 'Garabosse';
+	font-style: normal;
+	font-weight: 400;
+	font-stretch: 100%;
+	src: url(/garabosse.woff2) format(woff2);
+	font-display: auto;
+}
+
+@font-face {
+	font-family: 'Q-Sci';
+	font-style: normal;
+	font-weight: 900;
+	font-stretch: 100%;
+	src: url(/Q-Sci.woff2) format(woff2);
+	font-display: auto;
+}
+
+body.slides {
+	--font-serif: Garabosse, serif;
+	--font-heading: 'Q-Sci', sans-serif;
+	h1, h2, h3 {
+		font-family: var(--font-heading);
+	}
+	p, ul, ol {
+		font-family: var(--font-serif);
+	}
+}
+
+.slide {
+	&:nth-child(3) {
+		--color: #000;
+		background: center / cover url('/Tommi’s_identity_puzzle.jpg'), #FFF;
+	}
+	&:nth-child(5) {
+		--color: #FFF;
+		background: center / cover url('/Tommi’s_Metathinking_Metamachine.jpg'), #000;
+	}
+	&:nth-child(6) {
+		--color: #FFF;
+		background: center / cover url('/Metathinking_Matamachine_–_Lighting_candles.jpg'), #000;
+	}
+	&:nth-child(8) {
+		--color: #000;
+		background: center / cover url('/xpub-SI28-git-screenshot.png'), #FFF;
+	}
+	&:nth-child(12) {
+		--color: #FFF;
+		background: linear-gradient(#0037FC77, #0037FC77), center / cover url('https://hub.xpub.nl/sergio/SI29/ourdigitalhome/rooms/about/IDG_20260314_143517_858.JPG'), #0037FC;
+	}
+	&:nth-child(13) {
+		--color: #FFF;
+		background: linear-gradient(#0037FC77, #0037FC77), center / cover url('https://hub.xpub.nl/sergio/SI29/ourdigitalhome/rooms/about/IDG_20260314_142237_245.JPG'), #0037FC;
+	}
+	&:nth-child(15) {
+		--color: #2F2D2E;
+		background: linear-gradient(#F5B0A5CC, #F5B0A5CC), center / cover url('https://lascuolaopensource.xyz/media/pages/archivio/sapere-fare-diventare-report-e-docs/aebc1952ff-1780674259/y-1-800x-q66.webp'), #F5B0A5;
+	}
+	&:nth-child(16) {
+		--color: #2F2D2E;
+		background: linear-gradient(#C9CC8388, #C9CC8388), center / cover url('/loropiceno-panorama.jpg'), #C9CC8388;
+	}
+	&:nth-child(17) {
+		--color: #FFF;
+		background: center / cover url('/1000-flies.jpg'), #000;
+	}
+	&:nth-child(19) {
+		--color: #FFF;
+		background: center / cover url('/dwebcamp2026-open-social-space.jpg'), #000;
+	}
+	&:nth-child(20) {
+		--color: #FFF;
+		background: linear-gradient(#51267B99, #51267B99), center / cover url('/scambi2026-lab-aree-interne.jpg'), #000;
+		h2 {
+			color: #F8CC1A;
+		}
+	}
+	&:nth-child(22) {
+		span.highlight {
+			color: var(--primary);
+		}
+	}
+	&:nth-child(28) {
+		--color: #800000;
+		background: linear-gradient(#FFE68099, #FFE68099), center / cover url('/eliza-dashboard.jpg'), #FFF;
+	}
+	&:nth-child(29),
+	&:nth-child(30) {
+		--color: #800000;
+		--bg: #FFE680;
+	}
+}
+
+@media print {
+	@page {
+		size: 148mm 105mm;
+		margin: none;
+		@bottom-right-corner {
+			content: counter(slide);
+		}
+	}
+
+	body {
+		&.slides {
+			.slide {
+				break-after: page;
+				padding: 7mm;
+				width: 148mm;
+				height: 105mm;
+				margin: 0;
+				font-size: .5cm;
+				gap: .5cm;
+				h1 {
+					font-size: 1.6cm !important;
+				}
+				h2, h3 {
+					font-size: 1cm;
+				}
+				p, ol, li {
+					font-size: .45cm;
+					a {
+						text-decoration: none;
+						&::after {
+							content: none !important;
+						}
+					}
+					small {
+						font-size: 70%;
+					}
+				}
+				figure {
+					img {
+						border-radius: 0;
+					}
+				}
+				&::after {
+					content: none;
+				}
+				.qr {
+					svg {
+						width: 1.3cm;
+						height: 1.3cm;
+					}
+				}
+				&:nth-child(7) {
+					figure {
+						height: 75mm;
+					}
+				}
+				&:nth-child(29) {
+					figure {
+						height: 66mm;
+					}
+				}
+			}
+		}
+	}
+}
