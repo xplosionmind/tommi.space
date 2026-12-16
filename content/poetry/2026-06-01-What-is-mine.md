@@ -6,6 +6,14 @@ location: XPUB Studio
 permalink: /mine/
 lang: en
 image: /assets/1000-flies.jpg
+style: |
+  .poetry main.yellow {
+    background: center / cover url('/1000-flies.jpg'), #000;
+    color: #FFF;
+    h1 {
+      color: #FFF;
+    }
+  }
 ---
 What is mine makes me  
 What makes me is mine  
@@ -28,11 +36,4 @@ shy and mute as a mime,
 just comply, just sign.
 
 <style>
-.poetry main.yellow {
-	background: url('/1000-flies.jpg'), #000;
-	color: #FFF;
-	h1 {
-		color: #FFF;
-	}
-}
 </style>

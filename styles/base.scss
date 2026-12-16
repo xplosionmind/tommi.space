@@ -71,6 +71,7 @@ html {
 	scroll-behavior: smooth;
 	cursor: var(--cursor);
 	background: #000;
+
 }
 
 body {
@@ -83,6 +84,7 @@ body {
 	hyphens: auto;
 	font: var(--size-0) var(--font-sans);
 	background: repeating-linear-gradient(45deg, #FCC920, #FCC920 7rem, #000 7rem, #000 14rem);
+	box-sizing: border-box;
 
 	--bg: #000;
 	--bg-alt: var(--green-dark);

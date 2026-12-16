@@ -13,6 +13,7 @@
 		<link rel='stylesheet' href='/style.css' type='text/css'>
 		{% if stylesheet %}<link rel='stylesheet' type='text/css' href='{{ stylesheet }}'>{% endif %}
 		<link rel='stylesheet' href='/print.css' type='text/css' media='print'>
+		{% if slides %}<link rel='stylesheet' href='/slides.css' type='text/css'>{% endif %}
 	{% endunless %}
 
 	<!-- Favicon -->
@@ -147,14 +148,16 @@
 	</script>{% endunless %}
 
 	<!-- Page-specific styling -->
-	{% if primary %}
+	{% if primary and style %}
 		<style>
 			body {
 				--primary: {{ primary }} !important;
 			}
+			{{ style }}
 		</style>
 		<meta name='theme-color' content='{{ primary }}'>
 	{% else %}
+		<style>{{ style }}</style>
 		<meta name='theme-color' content='#FCC920' media='(prefers-color-scheme: light)'>
 		<meta name='theme-color' content='#000000' media='(prefers-color-scheme: dark)'>
 	{% endif %}
