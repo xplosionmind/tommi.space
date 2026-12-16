@@ -3,3 +3,5 @@ allowBuilds:
   '@parcel/watcher': true
   biblatex-csl-converter@https://codeload.github.com/h-tex/biblatex-csl-converter/tar.gz/223b6d2ba3219cdcd85e23205353dda83d922537: true
   core-js-pure: true
+minimumReleaseAgeExclude:
+  - '@11ty/eleventy@4.0.0-alpha.13'

@@ -1,6 +1,6 @@
 import { InputPathToUrlTransformPlugin, EleventyRenderPlugin, IdAttributePlugin } from '@11ty/eleventy';
 import syntaxHighlight from '@11ty/eleventy-plugin-syntaxhighlight';
-import htmlMinifier from 'html-minifier-next';
+import htmlMinifier from 'html-minifier';
 import { statSync } from 'node:fs';
 import process from 'node:process';
 import { execSync } from 'node:child_process';
