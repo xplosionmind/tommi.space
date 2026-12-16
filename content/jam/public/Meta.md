@@ -26,13 +26,13 @@ I put a lot of care and attention to details in this website—probably too much
 
 Here are some general current information about tommi.space. However, in the footer of every page you can find more details about that specific page.
 
-| Need                  | Solution                                                                     |
-| :-------------------- | :----------------------------------------------------------------------------|
-| <abbr title='Static Site Generator'>SSG</abbr> | [Eleventy](https://11ty.dev) v{{ eleventy.version }} |
-| Hosted on             | [Nebuchadnezzar](Nebuchadnezzar.md)                                          |
-| Source code           | [Codeberg]({{ site.source }})                                                |
-| Analytics             | None! (see <cite>[No analytics!](#No%20analytics!)</cite> below)                 |
-| Last built on         | <time datetime='{{ 'now' | date_to_xmlschema }}'>{{ 'now' | date: '%-d %B %Y at %H:%M:%S (%Z)' }}</time> |
+| Need                                           | Solution                                                         |                                |                                              |
+| :--------------------------------------------- | :--------------------------------------------------------------- | ------------------------------ | -------------------------------------------- |
+| <abbr title='Static Site Generator'>SSG</abbr> | [Eleventy](https://11ty.dev) v{{ eleventy.version }}             |                                |                                              |
+| Hosted on                                      | [Nebuchadnezzar](Nebuchadnezzar.md)                              |                                |                                              |
+| Source code                                    | [Codeberg]({{ site.source }})                                    |                                |                                              |
+| Analytics                                      | None! (see <cite>[No analytics!](#No%20analytics!)</cite> below) |                                |                                              |
+| Last built on                                  | <time datetime='{{ 'now'                                         | date_to_xmlschema }}'>{{ 'now' | date: '%-d %B %Y at %H:%M:%S (%Z)' }}</time> |
 
 While this table is kept up to date, the following sections are records of the development activity and the related choices.
 

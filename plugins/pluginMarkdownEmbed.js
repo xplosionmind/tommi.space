@@ -11,6 +11,11 @@ export default function (eleventyConfig, options = {}) {
 			if (!content) return content;
 			console.log(`[pluginMarkdownEmbed] Processing: ${data.page.inputPath}`);
 
+			// Shared heading-slug registry: markdown-it-anchor only de-duplicates ids
+			// within one render, so let every transcluded file rendered for this page
+			// share its slug state (other env state stays per-render).
+			const anchorSlugs = {};
+
 			// Regex to match markdown image syntax: ![alt text](file path)
 			const imageRegex = /!\[([^\]]*)\]\(([^)]+)\)/g;
 			const inputDir = './'; // matches dir.input
@@ -100,7 +105,7 @@ export default function (eleventyConfig, options = {}) {
 
 						if (filePath.endsWith('.md')) {
 							if (md) {
-								fileContent = md.render(fileContent);
+								fileContent = md.render(fileContent, { markdownItAnchor: { slugs: anchorSlugs } });
 							} else {
 								console.warn('[pluginMarkdownEmbed] Warning: md instance not provided in options');
 							}

@@ -226,7 +226,7 @@ export default function (eleventyConfig) {
 
 	eleventyConfig.on('eleventy.after', () => {
 		// Search indexing
-		execSync(`dx pagefind`, { encoding: 'utf-8' });
+		execSync(`pnpx pagefind`, { encoding: 'utf-8' });
 	});
 
 	return {

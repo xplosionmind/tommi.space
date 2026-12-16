@@ -1,13 +1,11 @@
 ---
 date: 2021-02-02T04:32:23+01:00
-updated: 2021-02-02T08:52:23+01:00
-aliases:
-  - Bar Santa Marta
-tags:
-  - place
 location: Al Canton
+aliases: [Bar Santa Marta]
+tags: [place]
+lang: it
 ---
-In Campo Santa Margherita, a Venezia, c’è un bar, **il** bar dello Spritz delle 17 per antonomasia. Tutti coloro che hanno almeno una volta bazzicato a Venezia possono capire molto facilmente a quale bar mi riferisco. La professoressa Montuschi lo utilizzava persino come soggetto delle proposizioni logiche di esempio durante il corso di <cite lang='en'>Logic and Philosophy of Science</cite>.
+In Campo Santa Margherita, a Venezia, c’è un bar, **il** bar dello Spritz delle 17 per antonomasia. Tutti coloro che hanno almeno una volta bazzicato a Venezia possono capire molto facilmente a quale bar mi riferisco. La professoressa Montuschi lo utilizzava persino come soggetto delle proposizioni logiche di esempio durante il corso di <cite lang=en>[Logic and Philosophy of Science 1](https://www.unive.it/data/course/445087)</cite>.
 
 Ecco, io non voglio dire che non ci si debba andare, anche perché in tutta sincerità sono un veneziano acquisito da molto poco tempo e, peraltro, per la metà di questo i locali sono stati chiusi; tuttavia, in questo posto i camerieri sono di dubbia simpatia, lo uno Spritz costa 4,50€ e, soprattutto, <u>non danno nulla da mangiare</u>.
 
@@ -20,13 +18,3 @@ Nella speranza di una meno sporadica frequentazione (non esclusivamente relativa
 <cite>Al Canton</cite> è il mio locale preferito a Venezia. Checché ne possano dire gli amanti dei banalissimi mondani bar del Campo.
 
 Se non fosse stato finora sufficientemente chiaro, considero *[Al Canton](Al%20Canton.md)* l’omologo veneziano de *[Il Cubo](Il%20Cubo.md)* di Sanremo.
-
-<div class=embed>
-	<iframe
-		title= 'Mappa che mostra la posizione di Al Canton'
-		src='https://osm.org/export/embed.html?bbox=12.315689557453881%2C45.4335643076138%2C12.317942613026391%2C45.43501358465862&amp;marker=45.434288950788584%2C12.316816085240134'>
-	</iframe>
-	<small>
-		<a href='https://osm.org/?mlat=45.43429&amp;mlon=12.31682#map=19/45.43429/12.31682'>Visualizza mappa ingrandita</a>
-	</small>
-</div>

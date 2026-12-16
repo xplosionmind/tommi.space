@@ -1,14 +1,12 @@
 ---
 date: 2021-05-24T12:21:46+02:00
 updated: 2021-12-15T22:41:32+01:00
-tags:
-  - diy
 location: Xplosion Attic
-description: La mia scrivania da me costruita con bancali riciclati
+tags: [diy]
+redirect_from: [/desk/]
 image: /assets/aida.webp
 lang: it
-redirect_from:
-  - /desk/
+description: La mia scrivania da me costruita con bancali riciclati.
 ---
 L’idea di Aida fu coltivata nella mia mente sin dal remoto 2014, quando, invece di ascoltare la lezione, impiegavo le ore di letteratura italiana per realizzare progetti di mobili realizzati con bancali riciclati.
 
@@ -32,3 +30,5 @@ Per ottimizzare gli spazi, scelsi di appoggiare la scrivania a supporti angolari
 <figure>
 	<img src='{{ image }}' alt='Un’immagine di Aida appena completata'>
 </figure>
+
+Aida prende il nome dall’[omonimo album](https://listenbrainz.org/album/7791bd99-945f-48d1-920f-4447e9828efd/ 'Aida – Rino Gaetano | ListenBrainz') di Rino Gaetano, che ovviamente è stato la colonna sonora durante la costruzione.
